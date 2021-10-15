@@ -1,6 +1,3 @@
-Frozen Vegetable Soup
-
-Ingredients
 3 tablespoons olive oil, plus more for drizzling
 1 onion
 2 garlic cloves
