@@ -2,21 +2,13 @@ Frozen Vegetable Soup
 
 Ingredients
 3 tablespoons olive oil, plus more for drizzling
-
 1 onion
-
 2 garlic cloves
-
-Salt 
-
+Salt
 6 cups any frozen vegetables (about 11/2 pounds)
-
 Bouquet garni of fresh herbs (or use 1 tablespoon dried Italian herb blend)
-
 1 small (15-ounce) can of diced tomatoes
-
 3 cups water, plus more as needed
-
 Pepper
 
 Instructions
